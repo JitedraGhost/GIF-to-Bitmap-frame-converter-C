@@ -1,0 +1,6 @@
+{
+  "name": "MonoFrame",
+  "description": "Resize animated GIFs, extract black-and-white moving subject silhouettes, and export frames and monochrome bitmap arrays into dedicated folders.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
